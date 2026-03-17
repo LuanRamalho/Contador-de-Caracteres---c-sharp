@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\obj\Debug\net10.0-windows\Contador de Caracteres.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\obj\Debug\net10.0-windows\Contador de Caracteres.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\obj\Debug\net10.0-windows\Contador de Caracteres.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\obj\Debug\net10.0-windows\Contador de Caracteres.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\bin\Debug\net10.0-windows\Contador de Caracteres.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\bin\Debug\net10.0-windows\Contador de Caracteres.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\bin\Debug\net10.0-windows\Contador de Caracteres.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\bin\Debug\net10.0-windows\Contador de Caracteres.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\bin\Debug\net10.0-windows\Contador de Caracteres.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\obj\Debug\net10.0-windows\Contador de Caracteres.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\obj\Debug\net10.0-windows\refint\Contador de Caracteres.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\obj\Debug\net10.0-windows\Contador de Caracteres.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\obj\Debug\net10.0-windows\Contador de Caracteres.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Contador de Caracteres\obj\Debug\net10.0-windows\ref\Contador de Caracteres.dll
